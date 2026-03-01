@@ -1,0 +1,10 @@
+langgraph
+langchain-google-genai
+pdfplumber
+python-dotenv
+pdf2image
+pytesseract
+requests
+beautifulsoup4
+playwright
+openai
